@@ -1,0 +1,30 @@
+.button-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.button-group button {
+  width: 100%;
+  padding: 10px;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.button-group button:hover {
+  background-color: #005fa3;
+}
+
+.button-group a {
+  color: #0078d7;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.button-group a:hover {
+  text-decoration: underline;
+}

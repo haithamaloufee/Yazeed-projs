@@ -1,0 +1,21 @@
+.page-container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+
+.left-side {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.login-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 340px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,30 @@
+.security-section {
+  flex: 1;
+  height: 100vh;
+  background: linear-gradient(135deg, #003b64, #005a8c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.security-box {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 30px 40px;
+  border-radius: 10px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.security-box h2 {
+  margin-bottom: 15px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.security-box p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #e6e6e6;
+}
